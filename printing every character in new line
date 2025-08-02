@@ -1,0 +1,14 @@
+    import java.util.*;
+    class CHARACEERLIST {
+        public static void  main(String[] args)
+        {
+            Scanner sc = new Scanner(System.in);
+            System.out.println( " enter the letter you want to print horizentaly");
+            String text = sc.nextLine();
+            for ( int i = 0; i < text.length(); i++)
+            {
+                char ch = text.charAt(i);
+                System.out.println(ch);
+            }
+        }
+    }
